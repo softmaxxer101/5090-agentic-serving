@@ -1,0 +1,127 @@
+STOP: run_5090_v2.sh is already running (see it with: tmux attach -t run).
+bash: /root/run_5090_v2_2.sh: No such file or directory
+STOP: run_5090_v2.sh is already running (see it with: tmux attach -t run).
+
+>>> 16:14 checking the machine
+GPU: NVIDIA GeForce RTX 5090
+driver CUDA: 13.2
+free disk in /root: 60G
+free disk for the models in /workspace/.cache/huggingface/: 60G
+
+>>> 16:14 setup (the first time: about 15-20 min of downloads)
+installing vLLM 0.32.0 (part A)
+installing AIPerf 0.14.0 + joules 0.8.3 (part A)
+installing vLLM 0.33.0 (part B)
+installing joules 0.8.2 (part B)
+
+>>> 16:15 part A: your 3060 AIPerf sweep on the 5090 (14 runs, about 11 min each)
+
+>>> 16:15 starting vLLM 0.32.0 with Qwen3-0.6B (the first time: model download and compile, a few minutes)
+non-default args: {'model_tag': 'Qwen/Qwen3-0.6B', 'enable_prompt_tokens_details': True, 'max_model_len': 32672, 'served_model_name': ['Qwen/Qwen3-0.6B'], 'num_gpu_blocks_override': 2043, 'enable_prefix_caching': True, 'max_num_seqs': 32}
+KV cache pinned: 32687 tokens (the 3060 had 32,687)
+=== Running C=5 Rep=1 (DURATION=600s) === 16:20, about 11 min
+=== Running C=5 Rep=2 (DURATION=600s) === 16:30, about 11 min
+=== Running C=8 Rep=1 (DURATION=600s) === 16:40, about 11 min
+=== Running C=8 Rep=2 (DURATION=600s) === 16:51, about 11 min
+=== Running C=11 Rep=1 (DURATION=600s) === 17:01, about 11 min
+=== Running C=11 Rep=2 (DURATION=600s) === 17:12, about 11 min
+=== Running C=13 Rep=1 (DURATION=600s) === 17:22, about 11 min
+=== Running C=13 Rep=2 (DURATION=600s) === 17:33, about 11 min
+=== Running C=16 Rep=1 (DURATION=600s) === 17:43, about 11 min
+=== Running C=16 Rep=2 (DURATION=600s) === 17:54, about 11 min
+=== Running C=21 Rep=1 (DURATION=600s) === 18:04, about 11 min
+=== Running C=21 Rep=2 (DURATION=600s) === 18:15, about 11 min
+=== Running C=32 Rep=1 (DURATION=600s) === 18:25, about 11 min
+=== Running C=32 Rep=2 (DURATION=600s) === 18:36, about 11 min
+
+>>> 18:46 part A finished; stopping its vLLM
+
+>>> 18:47 part B: the gate kit (vLLM 0.33.0, Qwen3-8B), baseline and gate at 4 session counts, about 1 h
+time left in the booking: 112 min (BUDGET_MIN=280 from the first start, 16:00)
+
+>>> 18:47 starting vLLM 0.33.0 once to read the 5090's KV capacity (the first time: 16 GB model download)
+!!! vLLM 0.33.0 with Qwen3-8B did not start, or did not report its KV capacity. Last lines:
+           ^^^^
+  File "/root/5090-v2-tools/agent-memory-wall/venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 193, in __init__
+    self.engine_core = EngineCoreClient.make_async_mp_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/5090-v2-tools/agent-memory-wall/venv-vllm/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/5090-v2-tools/agent-memory-wall/venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 170, in make_async_mp_client
+    return AsyncMPClient(
+           ^^^^^^^^^^^^^^
+  File "/root/5090-v2-tools/agent-memory-wall/venv-vllm/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/5090-v2-tools/agent-memory-wall/venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1163, in __init__
+    super().__init__(
+  File "/root/5090-v2-tools/agent-memory-wall/venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 699, in __init__
+    with launch_core_engines(
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/root/5090-v2-tools/agent-memory-wall/venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1393, in launch_core_engines
+    wait_for_engine_startup(
+  File "/root/5090-v2-tools/agent-memory-wall/venv-vllm/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1473, in wait_for_engine_startup
+    raise RuntimeError(
+RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+
+Finished, but these runs failed: gate-start. Send Bharat ~/run.log and ~/5090-runs.tgz.
+On your laptop: scp -P <PORT> root@<HOST>:~/5090-runs.tgz root@<HOST>:~/run.log .
+
+>>> 18:56 checking the machine
+GPU: NVIDIA GeForce RTX 5090
+driver CUDA: 13.2
+free disk in /root: 11G
+free disk for the models in /workspace/.cache/huggingface/: 11G
+
+>>> 18:56 setup (the first time: about 15-20 min of downloads)
+vLLM 0.32.0 (part A): already installed
+AIPerf 0.14.0 + joules 0.8.3 (part A): already installed
+vLLM 0.33.0 (part B): already installed
+joules 0.8.2 (part B): already installed
+
+>>> part A skipped (PARTS=B)
+
+>>> 18:56 part B: the gate kit (vLLM 0.33.0, Qwen3-8B), baseline and gate at 4 session counts, about 1 h
+time left in the booking: 103 min (BUDGET_MIN=280 from the first start, 16:00)
+
+>>> 18:56 starting vLLM 0.33.0 once to read the 5090's KV capacity (the first time: 16 GB model download)
+KV capacity: 85616 tokens (metric: 5351 blocks x 16; log line: 85616)
+session counts: 16 12 8 5 (90 s per policy)
+
+>>> 19:00 gate kit with 16 sessions: baseline, then the gate (about 14 min, at most 43)
+| policy | served | turns | cache hit | first p50 s | first p90 s | resume p50 s | resume p90 s | GPU J/turn |
+|---|---|---|---|---|---|---|---|---|
+| gpu-only | 16 | 65 | 0.0 | 6.0579 | 13.7158 | 10.1626 | 12.0887 | 793.65 |
+| brain-v0-adaptive | 16 | 60 | 0.6343 | 29.9521 | 67.5668 | 0.1356 | 1.027 | 632.28 |
+
+Gate against baseline: turns -7.7%, GPU energy per turn -20.3%, first-turn p90 13.7158 -> 67.5668 s, sessions served 16 -> 16.
+
+>>> 19:11 gate kit with 12 sessions: baseline, then the gate (about 14 min, at most 43)
+| policy | served | turns | cache hit | first p50 s | first p90 s | resume p50 s | resume p90 s | GPU J/turn |
+|---|---|---|---|---|---|---|---|---|
+| gpu-only | 12 | 61 | 0.0441 | 4.676 | 10.7266 | 3.2715 | 5.7521 | 799.14 |
+| brain-v0-adaptive | 12 | 54 | 0.6249 | 4.6794 | 38.2021 | 0.1411 | 1.8283 | 657.91 |
+
+Gate against baseline: turns -11.5%, GPU energy per turn -17.7%, first-turn p90 10.7266 -> 38.2021 s, sessions served 12 -> 12.
+
+>>> 19:22 gate kit with 8 sessions: baseline, then the gate (about 14 min, at most 43)
+| policy | served | turns | cache hit | first p50 s | first p90 s | resume p50 s | resume p90 s | GPU J/turn |
+|---|---|---|---|---|---|---|---|---|
+| gpu-only | 8 | 59 | 0.5997 | 3.1181 | 5.3932 | 0.1529 | 2.1464 | 656.17 |
+| brain-v0-adaptive | 8 | 57 | 0.6813 | 3.0978 | 5.3744 | 0.1519 | 3.3277 | 631.41 |
+
+Gate against baseline: turns -3.4%, GPU energy per turn -3.8%, first-turn p90 5.3932 -> 5.3744 s, sessions served 8 -> 8.
+
+>>> 19:34 gate kit with 5 sessions: baseline, then the gate (about 14 min, at most 43)
+| policy | served | turns | cache hit | first p50 s | first p90 s | resume p50 s | resume p90 s | GPU J/turn |
+|---|---|---|---|---|---|---|---|---|
+| gpu-only | 5 | 45 | 0.8691 | 1.7449 | 3.1049 | 0.1454 | 0.1676 | 665.0 |
+| brain-v0-adaptive | 5 | 45 | 0.8691 | 1.755 | 3.1127 | 0.1453 | 0.1666 | 664.26 |
+
+Gate against baseline: turns +0.0%, GPU energy per turn -0.1%, first-turn p90 3.1049 -> 3.1127 s, sessions served 5 -> 5.
+
+ALL DONE, every run finished.
+On your laptop: scp -P <PORT> root@<HOST>:~/5090-runs.tgz root@<HOST>:~/run.log .
