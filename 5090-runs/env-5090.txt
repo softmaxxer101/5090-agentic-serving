@@ -1,0 +1,1751 @@
+=== 2026-12-03T16:15:57Z run_5090_v2.sh (PARTS=AB)
+Linux 00948792cd89 6.8.0-149-generic #149-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:21:10 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Thu Dec  3 16:15:57 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.112.07             Driver Version: 595.112.07     CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5090        On  |   00000000:41:00.0 Off |                  N/A |
+| 40%   22C    P8             14W /  575W |       2MiB /  32607MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Thu Dec  3 16:15:57 2026
+Driver Version                                         : 595.112.07
+CUDA Version                                           : 13.2
+
+Attached GPUs                                          : 1
+GPU 00000000:41:00.0
+    Product Name                                       : NVIDIA GeForce RTX 5090
+    Product Brand                                      : GeForce
+    Product Architecture                               : Blackwell
+    Display Mode                                       : Requested functionality has been deprecated
+    Display Attached                                   : No
+    Display Active                                     : Disabled
+    Persistence Mode                                   : Enabled
+    Addressing Mode                                    : None
+    MIG Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    Accounting Mode                                    : Disabled
+    Accounting Mode Buffer Size                        : 4000
+    Driver Model
+        Current                                        : N/A
+        Pending                                        : N/A
+    Serial Number                                      : 0
+    GPU UUID                                           : GPU-c31bc8e3-6fdc-64f0-e4b9-97496329298b
+    GPU PDI                                            : 0xfefa4c555210e7bb
+    Minor Number                                       : 1
+    VBIOS Version                                      : 98.02.2E.80.4F
+    MultiGPU Board                                     : No
+    Board ID                                           : 0x4100
+    Board Part Number                                  : N/A
+    GPU Part Number                                    : 2B85-300-A1
+    FRU Part Number                                    : N/A
+    Platform Info
+        Chassis Serial Number                          : 
+        Slot Number                                    : 0
+        Tray Index                                     : 0
+        Host ID                                        : 1
+        Peer Type                                      : Direct Connected
+        Module Id                                      : 1
+        GPU Fabric GUID                                : 0x0000000000000000
+    Inforom Version
+        Image Version                                  : G005.0000.98.01
+        OEM Object                                     : 2.1
+        ECC Object                                     : N/A
+        Power Management Object                        : N/A
+    Inforom BBX Object Flush
+        Latest Timestamp                               : N/A
+        Latest Duration                                : N/A
+    GPU Operation Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    GPU C2C Mode                                       : Disabled
+    GPU Virtualization Mode
+        Virtualization Mode                            : None
+        Host VGPU Mode                                 : N/A
+        vGPU Heterogeneous Mode                        : N/A
+    GPU Recovery Action                                : None
+    GSP Firmware Version                               : 595.112.07
+    IBMNPU
+        Relaxed Ordering Mode                          : N/A
+    PCI
+        Bus                                            : 0x41
+        Device                                         : 0x00
+        Domain                                         : 0x0000
+        Base Classcode                                 : 0x3
+        Sub Classcode                                  : 0x0
+        Device Id                                      : 0x2B8510DE
+        Bus Id                                         : 00000000:41:00.0
+        Sub System Id                                  : 0x205910DE
+        GPU Link Info
+            PCIe Generation
+                Max                                    : 5
+                Current                                : 1
+                Device Current                         : 1
+                Device Max                             : 5
+                Host Max                               : 5
+            Link Width
+                Max                                    : 16x
+                Current                                : 16x
+        Bridge Chip
+            Type                                       : N/A
+            Firmware                                   : N/A
+        Replays Since Reset                            : 0
+        Replay Number Rollovers                        : 0
+        Tx Throughput                                  : 741 KB/s
+        Rx Throughput                                  : 480 KB/s
+        Atomic Caps Outbound                           : N/A
+        Atomic Caps Inbound                            : FETCHADD_32 FETCHADD_64 SWAP_32 SWAP_64 CAS_32 CAS_64 
+    Fan Speed                                          : 40 %
+    Performance State                                  : P8
+    Clocks Event Reasons
+        Idle                                           : Not Active
+        Applications Clocks Setting                    : Not Active
+        SW Power Cap                                   : Not Active
+        HW Slowdown                                    : Not Active
+            HW Thermal Slowdown                        : Not Active
+            HW Power Brake Slowdown                    : Not Active
+        Sync Boost                                     : Not Active
+        SW Thermal Slowdown                            : Not Active
+        Display Clock Setting                          : Not Active
+    Clocks Event Reasons Counters
+        SW Power Capping                               : 64675711491 us
+        Sync Boost                                     : 0 us
+        SW Thermal Slowdown                            : 0 us
+        HW Thermal Slowdown                            : 0 us
+        HW Power Braking                               : 0 us
+    Sparse Operation Mode                              : N/A
+    FB Memory Usage
+        Total                                          : 32607 MiB
+        Reserved                                       : 497 MiB
+        Used                                           : 2 MiB
+        Free                                           : 32110 MiB
+    BAR1 Memory Usage
+        Total                                          : 256 MiB
+        Used                                           : 1 MiB
+        Free                                           : 255 MiB
+    Conf Compute Protected Memory Usage
+        Total                                          : 0 MiB
+        Used                                           : 0 MiB
+        Free                                           : 0 MiB
+    Compute Mode                                       : Default
+    Utilization
+        GPU                                            : 0 %
+        Memory                                         : 0 %
+        Encoder                                        : 0 %
+        Decoder                                        : 0 %
+        JPEG                                           : 0 %
+        OFA                                            : 0 %
+    Encoder Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    FBC Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    DRAM Encryption Mode
+        Current                                        : Disabled
+        Pending                                        : Disabled
+    ECC Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    ECC Errors
+        Volatile
+            SRAM Correctable                           : N/A
+            SRAM Uncorrectable Parity                  : N/A
+            SRAM Uncorrectable SEC-DED                 : N/A
+            DRAM Correctable                           : N/A
+            DRAM Uncorrectable                         : N/A
+        Aggregate
+            SRAM Correctable                           : N/A
+            SRAM Uncorrectable Parity                  : N/A
+            SRAM Uncorrectable SEC-DED                 : N/A
+            DRAM Correctable                           : N/A
+            DRAM Uncorrectable                         : N/A
+            SRAM Threshold Exceeded                    : N/A
+        Aggregate Uncorrectable SRAM Sources
+            SRAM L2                                    : N/A
+            SRAM SM                                    : N/A
+            SRAM Microcontroller                       : N/A
+            SRAM PCIE                                  : N/A
+            SRAM Other                                 : N/A
+        Channel Repair Pending                         : No
+        TPC Repair Pending                             : No
+        Unrepairable Memory                            : N/A
+    Retired Pages
+        Single Bit ECC                                 : N/A
+        Double Bit ECC                                 : N/A
+        Pending Page Blacklist                         : N/A
+    Remapped Rows                                      : N/A
+    Temperature
+        GPU Current Temp                               : 22 C
+        GPU T.Limit Temp                               : 68 C
+        GPU Shutdown T.Limit Temp                      : -5 C
+        GPU Slowdown T.Limit Temp                      : -2 C
+        GPU Max Operating T.Limit Temp                 : 0 C
+        GPU Target Temperature                         : N/A
+        Memory Current Temp                            : N/A
+        Memory Max Operating T.Limit Temp              : N/A
+    GPU Power Readings
+        Average Power Draw                             : 14.53 W
+        Instantaneous Power Draw                       : 14.53 W
+        Current Power Limit                            : 575.00 W
+        Requested Power Limit                          : 575.00 W
+        Default Power Limit                            : 575.00 W
+        Min Power Limit                                : 400.00 W
+        Max Power Limit                                : 575.00 W
+    GPU Memory Power Readings 
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    Power Smoothing                                    : N/A
+    Workload Power Profiles
+        Requested Profiles                             : N/A
+        Enforced Profiles                              : N/A
+    EDPp Multiplier                                    : N/A
+    Clocks
+        Graphics                                       : 180 MHz
+        SM                                             : 180 MHz
+        Memory                                         : 405 MHz
+        Video                                          : 600 MHz
+    Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Default Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : 3090 MHz
+        SM                                             : 3090 MHz
+        Memory                                         : 14001 MHz
+        Video                                          : 3090 MHz
+    Max Customer Boost Clocks
+        Graphics                                       : N/A
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+    Fabric
+        State                                          : N/A
+        Status                                         : N/A
+        CliqueId                                       : N/A
+        ClusterUUID                                    : N/A
+        Health
+            Summary                                    : N/A
+            Bandwidth                                  : N/A
+            Route Recovery in progress                 : N/A
+            Route Unhealthy                            : N/A
+            Access Timeout Recovery                    : N/A
+            Incorrect Configuration                    : N/A
+            Partition Assigned                         : N/A
+    Processes                                          : None
+    Capabilities
+        EGM                                            : disabled
+
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           52 bits physical, 57 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  256
+On-line CPU(s) list:                     0-255
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 9554 64-Core Processor
+CPU family:                              25
+Model:                                   17
+Thread(s) per core:                      2
+Core(s) per socket:                      64
+Socket(s):                               2
+Stepping:                                1
+Frequency boost:                         enabled
+CPU(s) scaling MHz:                      47%
+CPU max MHz:                             3764.2019
+CPU min MHz:                             1500.0000
+BogoMIPS:                                6190.68
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd amd_ppin cppc amd_ibpb_ret arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid overflow_recov succor smca fsrm flush_l1d debug_swap ibpb_exit_to_user
+Virtualization:                          AMD-V
+L1d cache:                               4 MiB (128 instances)
+L1i cache:                               4 MiB (128 instances)
+L2 cache:                                128 MiB (128 instances)
+L3 cache:                                512 MiB (16 instances)
+NUMA node(s):                            2
+NUMA node0 CPU(s):                       0-63,128-191
+NUMA node1 CPU(s):                       64-127,192-255
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Mitigation; Safe RET
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP always-on; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Mitigation; Clear CPU buffers
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+               total        used        free      shared  buff/cache   available
+Mem:             503         123         252           0         128         379
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          60G   32G   29G  53% /
+overlay          60G   32G   29G  53% /
+--- uv: uv 0.11.32 (x86_64-unknown-linux-gnu)
+--- gate kit commit: 006bc49157a47eecc31d1fdf5a9ef718f16c0694
+--- uv pip freeze /root/5090-v2-tools/a-vllm
+Using Python 3.12.13 environment at: /root/5090-v2-tools/a-vllm
+agent-detector==2.0.0
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiosignal==1.4.0
+annotated-doc==0.0.6
+annotated-types==0.8.0
+anthropic==2.8.0
+anyio==4.16.0
+apache-tvm-ffi==0.1.11
+astor==0.8.1
+attrs==26.1.0
+blake3==1.0.11
+cachetools==8.0.0
+cbor2==6.2.1
+certifi==2026.10.23
+cffi==2.1.1
+charset-normalizer==3.5.2
+click==8.5.1
+cloudpickle==3.1.2
+compressed-tensors==0.17.0
+cryptography==50.0.2
+cuda-bindings==13.5.0
+cuda-core==1.2.2
+cuda-pathfinder==1.8.6
+cuda-python==13.5.0
+cuda-tile==1.8.1
+cuda-toolkit==13.0.3.0
+depyf==0.20.0
+detect-installer==0.2.1
+dill==0.4.1
+dnspython==2.9.2
+docstring-parser==0.18.0
+einops==0.8.2
+email-validator==2.3.0
+fastapi==0.136.3
+fastapi-cli==0.0.33
+fastapi-cloud-cli==0.28.0
+fastar==0.12.0
+fastsafetensors==0.5.0
+filelock==4.2.10
+flashinfer-python==0.7.0.post1
+frozenlist==1.8.0
+fsspec==2026.9.0
+googleapis-common-protos==1.76.0
+grpcio==1.85.1
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httpcore2==2.16.0
+httptools==0.9.0
+httpx==0.28.1
+httpx2==2.16.0
+huggingface-hub==2.4.0
+humming-kernels==0.1.17
+idna==3.20
+ijson==3.6.0
+instanttensor==0.2.3
+interegular==0.3.3
+jinja2==3.1.6
+jiter==0.19.0
+jmespath==1.1.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+lark==1.2.2
+llguidance==1.7.6
+llvmlite==0.47.0
+lm-format-enforcer==0.11.3
+loguru==0.8.0
+markdown-it-py==4.3.0
+markupsafe==3.0.4
+mcp==2.3.0
+mcp-types==2.3.0
+mdurl==0.1.2
+mistral-common==1.13.1
+ml-dtypes==0.6.0
+model-hosting-container-standards==0.1.16
+mpmath==1.3.0
+msgspec==0.22.0
+multidict==7.2.1
+nccl-extensions==0.2.0
+nccl4py==0.6.0
+networkx==3.7
+ninja==1.13.2
+numba==0.65.0
+numpy==2.3.5
+nvidia-cublas==13.1.1.3
+nvidia-cuda-cccl==13.3.5.0.6
+nvidia-cuda-crt==13.5.37
+nvidia-cuda-cupti==13.0.85
+nvidia-cuda-nvcc==13.5.37
+nvidia-cuda-nvrtc==13.0.88
+nvidia-cuda-runtime==13.0.96
+nvidia-cudnn-cu13==9.20.0.48
+nvidia-cudnn-frontend==1.32.3
+nvidia-cufft==12.0.0.61
+nvidia-cufile==1.15.1.6
+nvidia-curand==10.4.0.35
+nvidia-cusolver==12.0.4.66
+nvidia-cusparse==12.6.3.3
+nvidia-cusparselt-cu13==0.8.1
+nvidia-cutlass-dsl==4.8.0
+nvidia-cutlass-dsl-libs-base==4.8.0
+nvidia-cutlass-dsl-libs-core==4.8.0
+nvidia-cutlass-dsl-libs-cu12==4.8.0
+nvidia-cutlass-dsl-libs-cu13==4.8.0
+nvidia-ml-py==13.615.71
+nvidia-nccl-cu13==2.29.7
+nvidia-nvjitlink==13.5.37
+nvidia-nvshmem-cu13==3.4.5
+nvidia-nvtx==13.0.85
+nvidia-nvvm==13.5.37
+nvtx==0.2.15
+openai==3.50.0
+opencv-python-headless==5.0.0.93
+opentelemetry-api==1.45.2
+opentelemetry-exporter-http-transport==0.66b2
+opentelemetry-exporter-otlp==1.45.2
+opentelemetry-exporter-otlp-common==0.66b2
+opentelemetry-exporter-otlp-proto-common==1.45.2
+opentelemetry-exporter-otlp-proto-grpc==1.45.2
+opentelemetry-exporter-otlp-proto-http==1.45.2
+opentelemetry-proto==1.45.2
+opentelemetry-sdk==1.45.2
+opentelemetry-semantic-conventions==0.66b2
+opentelemetry-semantic-conventions-ai==0.5.1
+oss-harmony==0.0.12
+outlines-core==0.2.14
+packaging==26.3
+partial-json-parser==0.2.1.1.post7
+pillow==13.0.0
+prometheus-client==0.26.0
+prometheus-fastapi-instrumentator==8.1.0
+propcache==0.5.4
+protobuf==7.36.2
+psutil==7.2.2
+py-cpuinfo==9.0.0
+pybase64==1.5.2
+pycountry==26.2.16
+pycparser==3.12
+pydantic==2.14.3
+pydantic-core==2.50.4
+pydantic-extra-types==2.11.1
+pydantic-settings==2.16.2
+pygments==2.21.0
+pyjwt==2.15.1
+pynvvideocodec==2.0.4
+python-dotenv==1.2.4
+python-json-logger==4.2.0
+python-multipart==0.0.33
+pyyaml==6.0.3
+pyzmq==27.3.0
+quack-kernels==0.6.5
+referencing==0.37.0
+regex==2026.11.9
+requests==2.34.2
+rich==15.0.0
+rich-toolkit==0.20.6
+rignore==0.8.1
+rpds-py==2026.9.1
+safetensors==0.8.0
+sentencepiece==0.2.3
+sentry-sdk==2.75.0
+setproctitle==1.3.8
+setuptools==80.10.2
+shellingham==1.5.4
+six==1.17.0
+sniffio==1.3.1
+sse-starlette==3.7.0
+starlette==1.10.0
+supervisor==4.3.0
+sympy==1.14.0
+tabulate==0.10.0
+tiktoken==0.14.0
+tilelang==0.1.12
+tokenizers==0.23.3
+tokenspeed-mla==0.2.15
+tokenspeed-triton==3.9.10.post20261028
+torch==2.13.0
+torch-c-dlpack-ext==0.1.5
+torchaudio==2.11.0
+torchcodec==0.17.0
+torchvision==0.28.0
+tqdm==4.70.1
+transformers==5.19.0
+triton==3.7.1
+truststore==0.10.5
+typer==0.29.1
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+urllib3==2.8.0
+uvicorn==0.54.0
+uvloop==0.23.0
+vllm==0.32.0
+watchfiles==1.3.0
+websockets==17.4
+xgrammar==0.2.8
+yarl==1.25.1
+z3-solver==4.15.4.0
+--- uv pip freeze /root/5090-v2-tools/a-bench
+Using Python 3.12.13 environment at: /root/5090-v2-tools/a-bench
+aiofiles==24.1.0
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiosignal==1.4.0
+aiosqlite==0.22.1
+aiperf==0.14.0
+alembic==1.20.1
+annotated-doc==0.0.6
+annotated-types==0.8.0
+anyio==4.16.0
+attrs==26.1.0
+blinker==1.9.0
+brotli==1.2.1
+certifi==2026.10.23
+cffi==2.1.1
+charset-normalizer==3.5.2
+choreographer==1.4.0
+click==8.5.1
+colorlog==6.12.0
+contourpy==1.4.0
+cycler==0.12.1
+cyclopts==4.25.3
+dash==3.1.1
+dash-bootstrap-components==2.0.4
+datasets==5.2.0
+dill==0.4.1
+docstring-parser==0.18.0
+fastapi==0.162.5
+ffmpeg-python==0.2.0
+filelock==4.2.10
+flask==3.1.3
+fonttools==4.68.0
+frozenlist==1.8.0
+fsspec==2026.9.0
+future==1.0.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httptools==0.9.0
+httpx==0.28.1
+huggingface-hub==1.33.0
+idna==3.20
+importlib-metadata==10.2.0
+iniconfig==2.3.1
+iso8601==2.1.0
+itsdangerous==2.2.0
+jinja2==3.1.6
+jmespath==1.0.1
+jsonpatch==1.47
+jsonpointer==3.12
+kaleido==1.2.0
+kiwisolver==1.5.1
+kopf==1.45.2
+kubernetes-asyncio==32.3.2
+landauer-gap==0.8.3
+lazy-importer==0.1.0
+linkify-it-py==2.2.0
+logistro==2.0.1
+mako==1.4.3
+markdown-it-py==4.3.0
+markupsafe==3.0.4
+matplotlib==3.11.2
+mdit-py-plugins==0.7.0
+mdurl==0.1.2
+msgspec==0.22.0
+multidict==7.2.1
+multiprocess==0.70.19
+narwhals==2.28.0
+nest-asyncio==1.6.0
+numpy==2.5.4
+nvidia-ml-py==13.615.71
+opentelemetry-api==1.45.2
+optuna==5.0.0
+orjson==3.11.9
+packaging==26.3
+pandas==2.3.3
+pillow==13.0.0
+platformdirs==4.14.5
+plotly==6.4.0
+pluggy==1.7.0
+prometheus-client==0.23.1
+propcache==0.5.4
+protobuf==7.36.2
+psutil==7.0.0
+pyarrow==26.0.1
+pycparser==3.12
+pydantic==2.14.3
+pydantic-core==2.50.4
+pydantic-settings==2.16.2
+pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.2.0
+pytest-timeout==2.4.0
+python-dateutil==4.0.0
+python-dotenv==1.2.4
+python-json-logger==4.2.0
+python-multipart==0.0.33
+pytz==2026.6
+pyyaml==6.0.3
+pyzmq==26.4.0
+regex==2026.11.9
+requests==2.34.2
+retrying==1.4.2
+rich==14.1.0
+rich-rst==2.2.0
+ruamel-yaml==0.18.17
+ruamel-yaml-clib==0.2.15
+safetensors==0.8.0
+scipy==1.18.1
+seaborn==0.13.2
+sentencepiece==0.2.3
+setproctitle==1.3.8
+setuptools==84.2.1
+shellingham==1.5.4
+simplejson==4.3.0
+six==1.17.0
+soundfile==0.13.1
+sqlalchemy==2.1.8
+starlette==1.10.0
+starlette-compress==2.0.0
+textual==6.2.1
+tiktoken==0.14.0
+tokenizers==0.23.3
+tqdm==4.70.1
+transformers==5.22.2
+typer==0.29.1
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+tzdata==2026.6
+urllib3==2.8.0
+uvicorn==0.54.0
+uvloop==0.23.0
+watchfiles==1.3.0
+websockets==17.4
+werkzeug==3.1.9
+xxhash==4.1.0
+yarl==1.25.1
+zipp==4.1.2
+zstandard==0.25.0
+--- uv pip freeze /root/5090-v2-tools/agent-memory-wall/venv-vllm
+Using Python 3.12.13 environment at: /root/5090-v2-tools/agent-memory-wall/venv-vllm
+agent-detector==2.0.0
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiosignal==1.4.0
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anthropic==2.16.0
+anyio==4.16.0
+apache-tvm-ffi==0.1.11
+astor==0.8.1
+attrs==26.1.0
+blake3==1.0.11
+cachetools==8.0.5
+cbor2==6.3.0
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+click==8.5.1
+cloudpickle==3.1.3
+compressed-tensors==0.17.0
+cryptography==50.0.2
+cuda-bindings==13.5.0
+cuda-core==1.2.2
+cuda-pathfinder==1.9.1
+cuda-python==13.5.0
+cuda-tile==1.8.1
+cuda-toolkit==13.0.3.0
+depyf==0.20.0
+detect-installer==0.2.1
+dill==0.4.1
+dnspython==2.9.2
+docstring-parser==0.18.0
+einops==0.8.2
+email-validator==2.4.0
+fastapi==0.136.3
+fastapi-cli==0.0.34
+fastapi-cloud-cli==0.28.1
+fastar==0.12.0
+fastsafetensors==0.5.0
+filelock==4.3.2
+flashinfer-python==0.7.2.post1
+frozenlist==1.8.0
+fsspec==2026.9.0
+googleapis-common-protos==1.76.0
+grpcio==1.86.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httpcore2==2.17.0
+httptools==0.9.0
+httpx==0.29.0
+httpx2==2.17.0
+huggingface-hub==2.5.0
+humming-kernels==0.1.19
+idna==3.20
+ijson==3.6.0
+instanttensor==0.2.3
+interegular==0.3.3
+jinja2==3.1.6
+jiter==0.19.0
+jmespath==1.1.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+lark==1.2.2
+llguidance==1.7.6
+llvmlite==0.47.0
+lm-format-enforcer==0.11.3
+loguru==0.8.0
+markdown-it-py==4.3.0
+markupsafe==3.0.4
+mcp==2.3.0
+mcp-types==2.3.0
+mdurl==0.1.2
+mistral-common==1.13.1
+ml-dtypes==0.7.0
+model-hosting-container-standards==0.1.16
+mpmath==1.3.0
+msgspec==0.23.0
+multidict==7.2.1
+nccl-extensions==0.2.0
+nccl4py==0.6.0
+networkx==3.7
+ninja==1.13.2
+numba==0.65.0
+numpy==2.3.5
+nvidia-cublas==13.1.1.3
+nvidia-cuda-cccl==13.3.5.0.6
+nvidia-cuda-crt==13.5.37
+nvidia-cuda-cupti==13.0.85
+nvidia-cuda-nvcc==13.5.37
+nvidia-cuda-nvrtc==13.0.88
+nvidia-cuda-runtime==13.0.96
+nvidia-cudnn-cu13==9.24.0.43
+nvidia-cudnn-frontend==1.33.0
+nvidia-cufft==12.0.0.61
+nvidia-cufile==1.15.1.6
+nvidia-curand==10.4.0.35
+nvidia-cusolver==12.0.4.66
+nvidia-cusparse==12.6.3.3
+nvidia-cusparselt-cu13==0.8.1
+nvidia-cutlass-dsl==4.8.0
+nvidia-cutlass-dsl-libs-base==4.8.0
+nvidia-cutlass-dsl-libs-core==4.8.0
+nvidia-cutlass-dsl-libs-cu12==4.8.0
+nvidia-cutlass-dsl-libs-cu13==4.8.0
+nvidia-ml-py==13.615.71
+nvidia-nccl-cu13==2.30.7
+nvidia-nvjitlink==13.5.37
+nvidia-nvshmem-cu13==3.4.5
+nvidia-nvtx==13.0.85
+nvidia-nvvm==13.5.37
+nvtx==0.2.15
+openai==3.62.0
+opencv-python-headless==5.1.0.95
+opentelemetry-api==1.45.3
+opentelemetry-exporter-http-transport==0.66b3
+opentelemetry-exporter-otlp==1.45.3
+opentelemetry-exporter-otlp-common==0.66b3
+opentelemetry-exporter-otlp-proto-common==1.45.3
+opentelemetry-exporter-otlp-proto-grpc==1.45.3
+opentelemetry-exporter-otlp-proto-http==1.45.3
+opentelemetry-proto==1.45.3
+opentelemetry-sdk==1.45.3
+opentelemetry-semantic-conventions==0.66b3
+opentelemetry-semantic-conventions-ai==0.5.1
+orjson==3.13.0
+oss-harmony==0.0.12
+outlines-core==0.2.14
+packaging==26.4
+partial-json-parser==0.2.1.1.post7
+pillow==13.0.0
+prometheus-client==0.26.0
+prometheus-fastapi-instrumentator==8.1.0
+propcache==0.5.4
+protobuf==7.36.2
+psutil==7.2.2
+py-cpuinfo==9.0.0
+pybase64==1.5.2
+pycountry==26.2.16
+pycparser==3.12
+pydantic==2.14.4
+pydantic-core==2.50.5
+pydantic-extra-types==2.11.1
+pydantic-settings==2.16.3
+pygments==2.21.0
+pyjwt==2.15.1
+pynvvideocodec==2.0.4
+python-dotenv==1.2.4
+python-json-logger==4.2.0
+python-multipart==0.0.34
+pyyaml==6.0.4
+pyzmq==27.3.0
+quack-kernels==0.6.5
+referencing==0.37.0
+regex==2026.11.30
+requests==2.34.2
+rich==15.0.0
+rich-toolkit==0.20.6
+rignore==0.8.1
+rpds-py==2026.9.1
+safetensors==0.8.0
+sentencepiece==0.2.3
+sentry-sdk==3.0.2
+setproctitle==1.3.8
+setuptools==80.10.2
+shellingham==1.5.4
+six==1.17.0
+sniffio==1.3.1
+sse-starlette==3.7.1
+starlette==1.10.0
+supervisor==4.3.0
+sympy==1.14.0
+tabulate==0.10.0
+tiktoken==0.14.0
+tilelang==0.1.12
+tokenizers==0.23.3
+tokenspeed-mla==2.0.3
+tokenspeed-triton==3.9.10.post20261028
+torch==2.14.0
+torch-c-dlpack-ext==0.1.5
+torchaudio==2.11.0
+torchcodec==0.17.0
+torchvision==0.29.0
+tqdm==4.70.1
+transformers==5.20.2
+triton==3.8.0
+truststore==0.10.5
+typer==0.29.3
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+urllib3==2.8.0
+uvicorn==0.55.0
+uvloop==0.23.0
+vllm==0.33.0
+watchfiles==1.3.0
+websockets==17.4
+xgrammar==0.2.8
+yarl==1.25.1
+z3-solver==4.15.4.0
+--- uv pip freeze /root/5090-v2-tools/agent-memory-wall/venv-bench
+Using Python 3.12.13 environment at: /root/5090-v2-tools/agent-memory-wall/venv-bench
+landauer-gap==0.8.2
+--- environment at start (VLLM_* unset before the servers start)
+CUDA_DEVICE_ORDER=PCI_BUS_ID
+CUDA_VERSION=13.0.0
+CUDA_VISIBLE_DEVICES=0
+HF_HOME=/workspace/.cache/huggingface/
+HF_HUB_ENABLE_HF_TRANSFER=1
+HF_XET_HIGH_PERFORMANCE=1
+NCCL_VERSION=2.27.7-1
+UV_CACHE_DIR=/workspace/.cache/uv/
+Qwen3-0.6B snapshot: c1899de289a04d12100db370d81485cdf75e47ca
+=== 2026-12-03T18:56:15Z run_5090_v2.sh (PARTS=B)
+Linux 00948792cd89 6.8.0-149-generic #149-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:21:10 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Thu Dec  3 18:56:15 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.112.07             Driver Version: 595.112.07     CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5090        On  |   00000000:41:00.0 Off |                  N/A |
+| 40%   22C    P8             13W /  575W |       2MiB /  32607MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Thu Dec  3 18:56:15 2026
+Driver Version                                         : 595.112.07
+CUDA Version                                           : 13.2
+
+Attached GPUs                                          : 1
+GPU 00000000:41:00.0
+    Product Name                                       : NVIDIA GeForce RTX 5090
+    Product Brand                                      : GeForce
+    Product Architecture                               : Blackwell
+    Display Mode                                       : Requested functionality has been deprecated
+    Display Attached                                   : No
+    Display Active                                     : Disabled
+    Persistence Mode                                   : Enabled
+    Addressing Mode                                    : None
+    MIG Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    Accounting Mode                                    : Disabled
+    Accounting Mode Buffer Size                        : 4000
+    Driver Model
+        Current                                        : N/A
+        Pending                                        : N/A
+    Serial Number                                      : 0
+    GPU UUID                                           : GPU-c31bc8e3-6fdc-64f0-e4b9-97496329298b
+    GPU PDI                                            : 0xfefa4c555210e7bb
+    Minor Number                                       : 1
+    VBIOS Version                                      : 98.02.2E.80.4F
+    MultiGPU Board                                     : No
+    Board ID                                           : 0x4100
+    Board Part Number                                  : N/A
+    GPU Part Number                                    : 2B85-300-A1
+    FRU Part Number                                    : N/A
+    Platform Info
+        Chassis Serial Number                          : 
+        Slot Number                                    : 0
+        Tray Index                                     : 0
+        Host ID                                        : 1
+        Peer Type                                      : Direct Connected
+        Module Id                                      : 1
+        GPU Fabric GUID                                : 0x0000000000000000
+    Inforom Version
+        Image Version                                  : G005.0000.98.01
+        OEM Object                                     : 2.1
+        ECC Object                                     : N/A
+        Power Management Object                        : N/A
+    Inforom BBX Object Flush
+        Latest Timestamp                               : N/A
+        Latest Duration                                : N/A
+    GPU Operation Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    GPU C2C Mode                                       : Disabled
+    GPU Virtualization Mode
+        Virtualization Mode                            : None
+        Host VGPU Mode                                 : N/A
+        vGPU Heterogeneous Mode                        : N/A
+    GPU Recovery Action                                : None
+    GSP Firmware Version                               : 595.112.07
+    IBMNPU
+        Relaxed Ordering Mode                          : N/A
+    PCI
+        Bus                                            : 0x41
+        Device                                         : 0x00
+        Domain                                         : 0x0000
+        Base Classcode                                 : 0x3
+        Sub Classcode                                  : 0x0
+        Device Id                                      : 0x2B8510DE
+        Bus Id                                         : 00000000:41:00.0
+        Sub System Id                                  : 0x205910DE
+        GPU Link Info
+            PCIe Generation
+                Max                                    : 5
+                Current                                : 1
+                Device Current                         : 1
+                Device Max                             : 5
+                Host Max                               : 5
+            Link Width
+                Max                                    : 16x
+                Current                                : 16x
+        Bridge Chip
+            Type                                       : N/A
+            Firmware                                   : N/A
+        Replays Since Reset                            : 0
+        Replay Number Rollovers                        : 0
+        Tx Throughput                                  : 730 KB/s
+        Rx Throughput                                  : 520 KB/s
+        Atomic Caps Outbound                           : N/A
+        Atomic Caps Inbound                            : FETCHADD_32 FETCHADD_64 SWAP_32 SWAP_64 CAS_32 CAS_64 
+    Fan Speed                                          : 40 %
+    Performance State                                  : P8
+    Clocks Event Reasons
+        Idle                                           : Not Active
+        Applications Clocks Setting                    : Not Active
+        SW Power Cap                                   : Not Active
+        HW Slowdown                                    : Not Active
+            HW Thermal Slowdown                        : Not Active
+            HW Power Brake Slowdown                    : Not Active
+        Sync Boost                                     : Not Active
+        SW Thermal Slowdown                            : Not Active
+        Display Clock Setting                          : Not Active
+    Clocks Event Reasons Counters
+        SW Power Capping                               : 64675711491 us
+        Sync Boost                                     : 0 us
+        SW Thermal Slowdown                            : 0 us
+        HW Thermal Slowdown                            : 0 us
+        HW Power Braking                               : 0 us
+    Sparse Operation Mode                              : N/A
+    FB Memory Usage
+        Total                                          : 32607 MiB
+        Reserved                                       : 497 MiB
+        Used                                           : 2 MiB
+        Free                                           : 32110 MiB
+    BAR1 Memory Usage
+        Total                                          : 256 MiB
+        Used                                           : 1 MiB
+        Free                                           : 255 MiB
+    Conf Compute Protected Memory Usage
+        Total                                          : 0 MiB
+        Used                                           : 0 MiB
+        Free                                           : 0 MiB
+    Compute Mode                                       : Default
+    Utilization
+        GPU                                            : 0 %
+        Memory                                         : 0 %
+        Encoder                                        : 0 %
+        Decoder                                        : 0 %
+        JPEG                                           : 0 %
+        OFA                                            : 0 %
+    Encoder Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    FBC Stats
+        Active Sessions                                : 0
+        Average FPS                                    : 0
+        Average Latency                                : 0
+    DRAM Encryption Mode
+        Current                                        : Disabled
+        Pending                                        : Disabled
+    ECC Mode
+        Current                                        : N/A
+        Pending                                        : N/A
+    ECC Errors
+        Volatile
+            SRAM Correctable                           : N/A
+            SRAM Uncorrectable Parity                  : N/A
+            SRAM Uncorrectable SEC-DED                 : N/A
+            DRAM Correctable                           : N/A
+            DRAM Uncorrectable                         : N/A
+        Aggregate
+            SRAM Correctable                           : N/A
+            SRAM Uncorrectable Parity                  : N/A
+            SRAM Uncorrectable SEC-DED                 : N/A
+            DRAM Correctable                           : N/A
+            DRAM Uncorrectable                         : N/A
+            SRAM Threshold Exceeded                    : N/A
+        Aggregate Uncorrectable SRAM Sources
+            SRAM L2                                    : N/A
+            SRAM SM                                    : N/A
+            SRAM Microcontroller                       : N/A
+            SRAM PCIE                                  : N/A
+            SRAM Other                                 : N/A
+        Channel Repair Pending                         : No
+        TPC Repair Pending                             : No
+        Unrepairable Memory                            : N/A
+    Retired Pages
+        Single Bit ECC                                 : N/A
+        Double Bit ECC                                 : N/A
+        Pending Page Blacklist                         : N/A
+    Remapped Rows                                      : N/A
+    Temperature
+        GPU Current Temp                               : 22 C
+        GPU T.Limit Temp                               : 68 C
+        GPU Shutdown T.Limit Temp                      : -5 C
+        GPU Slowdown T.Limit Temp                      : -2 C
+        GPU Max Operating T.Limit Temp                 : 0 C
+        GPU Target Temperature                         : N/A
+        Memory Current Temp                            : N/A
+        Memory Max Operating T.Limit Temp              : N/A
+    GPU Power Readings
+        Average Power Draw                             : 14.96 W
+        Instantaneous Power Draw                       : 14.96 W
+        Current Power Limit                            : 575.00 W
+        Requested Power Limit                          : 575.00 W
+        Default Power Limit                            : 575.00 W
+        Min Power Limit                                : 400.00 W
+        Max Power Limit                                : 575.00 W
+    GPU Memory Power Readings 
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    Power Smoothing                                    : N/A
+    Workload Power Profiles
+        Requested Profiles                             : N/A
+        Enforced Profiles                              : N/A
+    EDPp Multiplier                                    : N/A
+    Clocks
+        Graphics                                       : 180 MHz
+        SM                                             : 180 MHz
+        Memory                                         : 405 MHz
+        Video                                          : 592 MHz
+    Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Default Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : 3090 MHz
+        SM                                             : 3090 MHz
+        Memory                                         : 14001 MHz
+        Video                                          : 3090 MHz
+    Max Customer Boost Clocks
+        Graphics                                       : N/A
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+    Fabric
+        State                                          : N/A
+        Status                                         : N/A
+        CliqueId                                       : N/A
+        ClusterUUID                                    : N/A
+        Health
+            Summary                                    : N/A
+            Bandwidth                                  : N/A
+            Route Recovery in progress                 : N/A
+            Route Unhealthy                            : N/A
+            Access Timeout Recovery                    : N/A
+            Incorrect Configuration                    : N/A
+            Partition Assigned                         : N/A
+    Processes                                          : None
+    Capabilities
+        EGM                                            : disabled
+
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           52 bits physical, 57 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  256
+On-line CPU(s) list:                     0-255
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 9554 64-Core Processor
+CPU family:                              25
+Model:                                   17
+Thread(s) per core:                      2
+Core(s) per socket:                      64
+Socket(s):                               2
+Stepping:                                1
+Frequency boost:                         enabled
+CPU(s) scaling MHz:                      48%
+CPU max MHz:                             3764.2019
+CPU min MHz:                             1500.0000
+BogoMIPS:                                6190.68
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd amd_ppin cppc amd_ibpb_ret arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid overflow_recov succor smca fsrm flush_l1d debug_swap ibpb_exit_to_user
+Virtualization:                          AMD-V
+L1d cache:                               4 MiB (128 instances)
+L1i cache:                               4 MiB (128 instances)
+L2 cache:                                128 MiB (128 instances)
+L3 cache:                                512 MiB (16 instances)
+NUMA node(s):                            2
+NUMA node0 CPU(s):                       0-63,128-191
+NUMA node1 CPU(s):                       64-127,192-255
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Mitigation; Safe RET
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP always-on; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Mitigation; Clear CPU buffers
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+               total        used        free      shared  buff/cache   available
+Mem:             503         159         125           0         221         344
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          60G   50G   11G  83% /
+overlay          60G   50G   11G  83% /
+--- uv: uv 0.11.32 (x86_64-unknown-linux-gnu)
+--- gate kit commit: 006bc49157a47eecc31d1fdf5a9ef718f16c0694
+--- uv pip freeze /root/5090-v2-tools/a-vllm
+Using Python 3.12.13 environment at: /root/5090-v2-tools/a-vllm
+agent-detector==2.0.0
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiosignal==1.4.0
+annotated-doc==0.0.6
+annotated-types==0.8.0
+anthropic==2.8.0
+anyio==4.16.0
+apache-tvm-ffi==0.1.11
+astor==0.8.1
+attrs==26.1.0
+blake3==1.0.11
+cachetools==8.0.0
+cbor2==6.2.1
+certifi==2026.10.23
+cffi==2.1.1
+charset-normalizer==3.5.2
+click==8.5.1
+cloudpickle==3.1.2
+compressed-tensors==0.17.0
+cryptography==50.0.2
+cuda-bindings==13.5.0
+cuda-core==1.2.2
+cuda-pathfinder==1.8.6
+cuda-python==13.5.0
+cuda-tile==1.8.1
+cuda-toolkit==13.0.3.0
+depyf==0.20.0
+detect-installer==0.2.1
+dill==0.4.1
+dnspython==2.9.2
+docstring-parser==0.18.0
+einops==0.8.2
+email-validator==2.3.0
+fastapi==0.136.3
+fastapi-cli==0.0.33
+fastapi-cloud-cli==0.28.0
+fastar==0.12.0
+fastsafetensors==0.5.0
+filelock==4.2.10
+flashinfer-python==0.7.0.post1
+frozenlist==1.8.0
+fsspec==2026.9.0
+googleapis-common-protos==1.76.0
+grpcio==1.85.1
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httpcore2==2.16.0
+httptools==0.9.0
+httpx==0.28.1
+httpx2==2.16.0
+huggingface-hub==2.4.0
+humming-kernels==0.1.17
+idna==3.20
+ijson==3.6.0
+instanttensor==0.2.3
+interegular==0.3.3
+jinja2==3.1.6
+jiter==0.19.0
+jmespath==1.1.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+lark==1.2.2
+llguidance==1.7.6
+llvmlite==0.47.0
+lm-format-enforcer==0.11.3
+loguru==0.8.0
+markdown-it-py==4.3.0
+markupsafe==3.0.4
+mcp==2.3.0
+mcp-types==2.3.0
+mdurl==0.1.2
+mistral-common==1.13.1
+ml-dtypes==0.6.0
+model-hosting-container-standards==0.1.16
+mpmath==1.3.0
+msgspec==0.22.0
+multidict==7.2.1
+nccl-extensions==0.2.0
+nccl4py==0.6.0
+networkx==3.7
+ninja==1.13.2
+numba==0.65.0
+numpy==2.3.5
+nvidia-cublas==13.1.1.3
+nvidia-cuda-cccl==13.3.5.0.6
+nvidia-cuda-crt==13.5.37
+nvidia-cuda-cupti==13.0.85
+nvidia-cuda-nvcc==13.5.37
+nvidia-cuda-nvrtc==13.0.88
+nvidia-cuda-runtime==13.0.96
+nvidia-cudnn-cu13==9.20.0.48
+nvidia-cudnn-frontend==1.32.3
+nvidia-cufft==12.0.0.61
+nvidia-cufile==1.15.1.6
+nvidia-curand==10.4.0.35
+nvidia-cusolver==12.0.4.66
+nvidia-cusparse==12.6.3.3
+nvidia-cusparselt-cu13==0.8.1
+nvidia-cutlass-dsl==4.8.0
+nvidia-cutlass-dsl-libs-base==4.8.0
+nvidia-cutlass-dsl-libs-core==4.8.0
+nvidia-cutlass-dsl-libs-cu12==4.8.0
+nvidia-cutlass-dsl-libs-cu13==4.8.0
+nvidia-ml-py==13.615.71
+nvidia-nccl-cu13==2.29.7
+nvidia-nvjitlink==13.5.37
+nvidia-nvshmem-cu13==3.4.5
+nvidia-nvtx==13.0.85
+nvidia-nvvm==13.5.37
+nvtx==0.2.15
+openai==3.50.0
+opencv-python-headless==5.0.0.93
+opentelemetry-api==1.45.2
+opentelemetry-exporter-http-transport==0.66b2
+opentelemetry-exporter-otlp==1.45.2
+opentelemetry-exporter-otlp-common==0.66b2
+opentelemetry-exporter-otlp-proto-common==1.45.2
+opentelemetry-exporter-otlp-proto-grpc==1.45.2
+opentelemetry-exporter-otlp-proto-http==1.45.2
+opentelemetry-proto==1.45.2
+opentelemetry-sdk==1.45.2
+opentelemetry-semantic-conventions==0.66b2
+opentelemetry-semantic-conventions-ai==0.5.1
+oss-harmony==0.0.12
+outlines-core==0.2.14
+packaging==26.3
+partial-json-parser==0.2.1.1.post7
+pillow==13.0.0
+prometheus-client==0.26.0
+prometheus-fastapi-instrumentator==8.1.0
+propcache==0.5.4
+protobuf==7.36.2
+psutil==7.2.2
+py-cpuinfo==9.0.0
+pybase64==1.5.2
+pycountry==26.2.16
+pycparser==3.12
+pydantic==2.14.3
+pydantic-core==2.50.4
+pydantic-extra-types==2.11.1
+pydantic-settings==2.16.2
+pygments==2.21.0
+pyjwt==2.15.1
+pynvvideocodec==2.0.4
+python-dotenv==1.2.4
+python-json-logger==4.2.0
+python-multipart==0.0.33
+pyyaml==6.0.3
+pyzmq==27.3.0
+quack-kernels==0.6.5
+referencing==0.37.0
+regex==2026.11.9
+requests==2.34.2
+rich==15.0.0
+rich-toolkit==0.20.6
+rignore==0.8.1
+rpds-py==2026.9.1
+safetensors==0.8.0
+sentencepiece==0.2.3
+sentry-sdk==2.75.0
+setproctitle==1.3.8
+setuptools==80.10.2
+shellingham==1.5.4
+six==1.17.0
+sniffio==1.3.1
+sse-starlette==3.7.0
+starlette==1.10.0
+supervisor==4.3.0
+sympy==1.14.0
+tabulate==0.10.0
+tiktoken==0.14.0
+tilelang==0.1.12
+tokenizers==0.23.3
+tokenspeed-mla==0.2.15
+tokenspeed-triton==3.9.10.post20261028
+torch==2.13.0
+torch-c-dlpack-ext==0.1.5
+torchaudio==2.11.0
+torchcodec==0.17.0
+torchvision==0.28.0
+tqdm==4.70.1
+transformers==5.19.0
+triton==3.7.1
+truststore==0.10.5
+typer==0.29.1
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+urllib3==2.8.0
+uvicorn==0.54.0
+uvloop==0.23.0
+vllm==0.32.0
+watchfiles==1.3.0
+websockets==17.4
+xgrammar==0.2.8
+yarl==1.25.1
+z3-solver==4.15.4.0
+--- uv pip freeze /root/5090-v2-tools/a-bench
+Using Python 3.12.13 environment at: /root/5090-v2-tools/a-bench
+aiofiles==24.1.0
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiosignal==1.4.0
+aiosqlite==0.22.1
+aiperf==0.14.0
+alembic==1.20.1
+annotated-doc==0.0.6
+annotated-types==0.8.0
+anyio==4.16.0
+attrs==26.1.0
+blinker==1.9.0
+brotli==1.2.1
+certifi==2026.10.23
+cffi==2.1.1
+charset-normalizer==3.5.2
+choreographer==1.4.0
+click==8.5.1
+colorlog==6.12.0
+contourpy==1.4.0
+cycler==0.12.1
+cyclopts==4.25.3
+dash==3.1.1
+dash-bootstrap-components==2.0.4
+datasets==5.2.0
+dill==0.4.1
+docstring-parser==0.18.0
+fastapi==0.162.5
+ffmpeg-python==0.2.0
+filelock==4.2.10
+flask==3.1.3
+fonttools==4.68.0
+frozenlist==1.8.0
+fsspec==2026.9.0
+future==1.0.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httptools==0.9.0
+httpx==0.28.1
+huggingface-hub==1.33.0
+idna==3.20
+importlib-metadata==10.2.0
+iniconfig==2.3.1
+iso8601==2.1.0
+itsdangerous==2.2.0
+jinja2==3.1.6
+jmespath==1.0.1
+jsonpatch==1.47
+jsonpointer==3.12
+kaleido==1.2.0
+kiwisolver==1.5.1
+kopf==1.45.2
+kubernetes-asyncio==32.3.2
+landauer-gap==0.8.3
+lazy-importer==0.1.0
+linkify-it-py==2.2.0
+logistro==2.0.1
+mako==1.4.3
+markdown-it-py==4.3.0
+markupsafe==3.0.4
+matplotlib==3.11.2
+mdit-py-plugins==0.7.0
+mdurl==0.1.2
+msgspec==0.22.0
+multidict==7.2.1
+multiprocess==0.70.19
+narwhals==2.28.0
+nest-asyncio==1.6.0
+numpy==2.5.4
+nvidia-ml-py==13.615.71
+opentelemetry-api==1.45.2
+optuna==5.0.0
+orjson==3.11.9
+packaging==26.3
+pandas==2.3.3
+pillow==13.0.0
+platformdirs==4.14.5
+plotly==6.4.0
+pluggy==1.7.0
+prometheus-client==0.23.1
+propcache==0.5.4
+protobuf==7.36.2
+psutil==7.0.0
+pyarrow==26.0.1
+pycparser==3.12
+pydantic==2.14.3
+pydantic-core==2.50.4
+pydantic-settings==2.16.2
+pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.2.0
+pytest-timeout==2.4.0
+python-dateutil==4.0.0
+python-dotenv==1.2.4
+python-json-logger==4.2.0
+python-multipart==0.0.33
+pytz==2026.6
+pyyaml==6.0.3
+pyzmq==26.4.0
+regex==2026.11.9
+requests==2.34.2
+retrying==1.4.2
+rich==14.1.0
+rich-rst==2.2.0
+ruamel-yaml==0.18.17
+ruamel-yaml-clib==0.2.15
+safetensors==0.8.0
+scipy==1.18.1
+seaborn==0.13.2
+sentencepiece==0.2.3
+setproctitle==1.3.8
+setuptools==84.2.1
+shellingham==1.5.4
+simplejson==4.3.0
+six==1.17.0
+soundfile==0.13.1
+sqlalchemy==2.1.8
+starlette==1.10.0
+starlette-compress==2.0.0
+textual==6.2.1
+tiktoken==0.14.0
+tokenizers==0.23.3
+tqdm==4.70.1
+transformers==5.22.2
+typer==0.29.1
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+tzdata==2026.6
+urllib3==2.8.0
+uvicorn==0.54.0
+uvloop==0.23.0
+watchfiles==1.3.0
+websockets==17.4
+werkzeug==3.1.9
+xxhash==4.1.0
+yarl==1.25.1
+zipp==4.1.2
+zstandard==0.25.0
+--- uv pip freeze /root/5090-v2-tools/agent-memory-wall/venv-vllm
+Using Python 3.12.13 environment at: /root/5090-v2-tools/agent-memory-wall/venv-vllm
+agent-detector==2.0.0
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiosignal==1.4.0
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anthropic==2.16.0
+anyio==4.16.0
+apache-tvm-ffi==0.1.11
+astor==0.8.1
+attrs==26.1.0
+blake3==1.0.11
+cachetools==8.0.5
+cbor2==6.3.0
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+click==8.5.1
+cloudpickle==3.1.3
+compressed-tensors==0.17.0
+cryptography==50.0.2
+cuda-bindings==13.5.0
+cuda-core==1.2.2
+cuda-pathfinder==1.9.1
+cuda-python==13.5.0
+cuda-tile==1.8.1
+cuda-toolkit==13.0.3.0
+depyf==0.20.0
+detect-installer==0.2.1
+dill==0.4.1
+dnspython==2.9.2
+docstring-parser==0.18.0
+einops==0.8.2
+email-validator==2.4.0
+fastapi==0.136.3
+fastapi-cli==0.0.34
+fastapi-cloud-cli==0.28.1
+fastar==0.12.0
+fastsafetensors==0.5.0
+filelock==4.3.2
+flashinfer-python==0.7.2.post1
+frozenlist==1.8.0
+fsspec==2026.9.0
+googleapis-common-protos==1.76.0
+grpcio==1.86.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httpcore2==2.17.0
+httptools==0.9.0
+httpx==0.29.0
+httpx2==2.17.0
+huggingface-hub==2.5.0
+humming-kernels==0.1.19
+idna==3.20
+ijson==3.6.0
+instanttensor==0.2.3
+interegular==0.3.3
+jinja2==3.1.6
+jiter==0.19.0
+jmespath==1.1.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+lark==1.2.2
+llguidance==1.7.6
+llvmlite==0.47.0
+lm-format-enforcer==0.11.3
+loguru==0.8.0
+markdown-it-py==4.3.0
+markupsafe==3.0.4
+mcp==2.3.0
+mcp-types==2.3.0
+mdurl==0.1.2
+mistral-common==1.13.1
+ml-dtypes==0.7.0
+model-hosting-container-standards==0.1.16
+mpmath==1.3.0
+msgspec==0.23.0
+multidict==7.2.1
+nccl-extensions==0.2.0
+nccl4py==0.6.0
+networkx==3.7
+ninja==1.13.2
+numba==0.65.0
+numpy==2.3.5
+nvidia-cublas==13.1.1.3
+nvidia-cuda-cccl==13.3.5.0.6
+nvidia-cuda-crt==13.5.37
+nvidia-cuda-cupti==13.0.85
+nvidia-cuda-nvcc==13.5.37
+nvidia-cuda-nvrtc==13.0.88
+nvidia-cuda-runtime==13.0.96
+nvidia-cudnn-cu13==9.24.0.43
+nvidia-cudnn-frontend==1.33.0
+nvidia-cufft==12.0.0.61
+nvidia-cufile==1.15.1.6
+nvidia-curand==10.4.0.35
+nvidia-cusolver==12.0.4.66
+nvidia-cusparse==12.6.3.3
+nvidia-cusparselt-cu13==0.8.1
+nvidia-cutlass-dsl==4.8.0
+nvidia-cutlass-dsl-libs-base==4.8.0
+nvidia-cutlass-dsl-libs-core==4.8.0
+nvidia-cutlass-dsl-libs-cu12==4.8.0
+nvidia-cutlass-dsl-libs-cu13==4.8.0
+nvidia-ml-py==13.615.71
+nvidia-nccl-cu13==2.30.7
+nvidia-nvjitlink==13.5.37
+nvidia-nvshmem-cu13==3.4.5
+nvidia-nvtx==13.0.85
+nvidia-nvvm==13.5.37
+nvtx==0.2.15
+openai==3.62.0
+opencv-python-headless==5.1.0.95
+opentelemetry-api==1.45.3
+opentelemetry-exporter-http-transport==0.66b3
+opentelemetry-exporter-otlp==1.45.3
+opentelemetry-exporter-otlp-common==0.66b3
+opentelemetry-exporter-otlp-proto-common==1.45.3
+opentelemetry-exporter-otlp-proto-grpc==1.45.3
+opentelemetry-exporter-otlp-proto-http==1.45.3
+opentelemetry-proto==1.45.3
+opentelemetry-sdk==1.45.3
+opentelemetry-semantic-conventions==0.66b3
+opentelemetry-semantic-conventions-ai==0.5.1
+orjson==3.13.0
+oss-harmony==0.0.12
+outlines-core==0.2.14
+packaging==26.4
+partial-json-parser==0.2.1.1.post7
+pillow==13.0.0
+prometheus-client==0.26.0
+prometheus-fastapi-instrumentator==8.1.0
+propcache==0.5.4
+protobuf==7.36.2
+psutil==7.2.2
+py-cpuinfo==9.0.0
+pybase64==1.5.2
+pycountry==26.2.16
+pycparser==3.12
+pydantic==2.14.4
+pydantic-core==2.50.5
+pydantic-extra-types==2.11.1
+pydantic-settings==2.16.3
+pygments==2.21.0
+pyjwt==2.15.1
+pynvvideocodec==2.0.4
+python-dotenv==1.2.4
+python-json-logger==4.2.0
+python-multipart==0.0.34
+pyyaml==6.0.4
+pyzmq==27.3.0
+quack-kernels==0.6.5
+referencing==0.37.0
+regex==2026.11.30
+requests==2.34.2
+rich==15.0.0
+rich-toolkit==0.20.6
+rignore==0.8.1
+rpds-py==2026.9.1
+safetensors==0.8.0
+sentencepiece==0.2.3
+sentry-sdk==3.0.2
+setproctitle==1.3.8
+setuptools==80.10.2
+shellingham==1.5.4
+six==1.17.0
+sniffio==1.3.1
+sse-starlette==3.7.1
+starlette==1.10.0
+supervisor==4.3.0
+sympy==1.14.0
+tabulate==0.10.0
+tiktoken==0.14.0
+tilelang==0.1.12
+tokenizers==0.23.3
+tokenspeed-mla==2.0.3
+tokenspeed-triton==3.9.10.post20261028
+torch==2.14.0
+torch-c-dlpack-ext==0.1.5
+torchaudio==2.11.0
+torchcodec==0.17.0
+torchvision==0.29.0
+tqdm==4.70.1
+transformers==5.20.2
+triton==3.8.0
+truststore==0.10.5
+typer==0.29.3
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+urllib3==2.8.0
+uvicorn==0.55.0
+uvloop==0.23.0
+vllm==0.33.0
+watchfiles==1.3.0
+websockets==17.4
+xgrammar==0.2.8
+yarl==1.25.1
+z3-solver==4.15.4.0
+--- uv pip freeze /root/5090-v2-tools/agent-memory-wall/venv-bench
+Using Python 3.12.13 environment at: /root/5090-v2-tools/agent-memory-wall/venv-bench
+landauer-gap==0.8.2
+--- environment at start (VLLM_* unset before the servers start)
+CUDA_DEVICE_ORDER=PCI_BUS_ID
+CUDA_VERSION=13.0.0
+CUDA_VISIBLE_DEVICES=0
+HF_HOME=/workspace/.cache/huggingface/
+HF_HUB_ENABLE_HF_TRANSFER=1
+HF_XET_HIGH_PERFORMANCE=1
+NCCL_VERSION=2.27.7-1
+UV_CACHE_DIR=/workspace/.cache/uv/

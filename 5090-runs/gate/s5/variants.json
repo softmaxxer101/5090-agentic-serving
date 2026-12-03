@@ -1,0 +1,24 @@
+[
+ {
+  "engine": "vllm",
+  "python": "/root/5090-v2-tools/agent-memory-wall/venv-vllm/bin/python",
+  "flags": [],
+  "name": "vllm-gpu-8b",
+  "policy": "gpu-only"
+ },
+ {
+  "engine": "vllm",
+  "python": "/root/5090-v2-tools/agent-memory-wall/venv-vllm/bin/python",
+  "flags": [],
+  "name": "vllm-gate-8b",
+  "policy": "brain-v0-adaptive",
+  "admit": {
+   "mode": "adaptive",
+   "turns": 4,
+   "safety": 0.9,
+   "growth": 600,
+   "interval": 2,
+   "theta": 1.2
+  }
+ }
+]

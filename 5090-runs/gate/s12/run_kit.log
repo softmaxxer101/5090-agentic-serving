@@ -1,0 +1,30 @@
+Qwen/Qwen3-8B, 12 sessions, 90 s per policy, vllm: baseline, then the gate
+/root/5090-v2-tools/agent-memory-wall/venv-bench/bin/python /root/5090-v2-tools/agent-memory-wall/gate-kit/_agent_ctrl.py --model Qwen/Qwen3-8B --variants /root/5090-runs/gate/s12/variants.json --sessions 12 --pauses 5 --duration 90.0 --context 8000 --max-len 32768 --rounds 1 --cpu --gpu 0 --port 18000 --tool-tokens 400 --answer-tokens 200 --idle 30 --cooldown 20 --settle-window 60 --startup-timeout 2400 --out /root/5090-runs/gate/s12/gate-kit-raw.json
+meter: [{'name': 'GPU 0 NVIDIA GeForce RTX 5090', 'kind': 'gpu', 'method': 'nvml counter'}]
+policies: ['vllm-gpu-8b', 'vllm-gate-8b']
+
+=== vllm-gpu-8b (round 1)
+/root/5090-v2-tools/agent-memory-wall/venv-vllm/bin/python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-8B --served-model-name bench --port 18000 --max-model-len 32768 --gpu-memory-utilization 0.90 --enable-prefix-caching --enable-prompt-tokens-details
+ready in 45.0 s, idle 132.5 W
+  sessions  12, pause 5.0 s: 61 turns, 0 failed, cache hit 0.0441, 799.14 J/turn (799.14 with CPU), resume ttft p50/p90 3.2715/5.7521 s, 493.87 W
+
+=== vllm-gate-8b (round 1)
+/root/5090-v2-tools/agent-memory-wall/venv-vllm/bin/python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-8B --served-model-name bench --port 18000 --max-model-len 32768 --gpu-memory-utilization 0.90 --enable-prefix-caching --enable-prompt-tokens-details
+ready in 45.0 s, idle 121.66 W
+  sessions  12, pause 5.0 s: 54 turns, 0 failed, cache hit 0.6249, 657.91 J/turn (657.91 with CPU), resume ttft p50/p90 0.1411/1.3001 s, 387.51 W, with gate wait p50/p90 0.1411/1.8283 s
+
+=== CSV ===
+variant,engine,policy,round,idle_w,sessions,pause_median_s,turns,failed,wall_s,output_tokens,prompt_tokens,cached_tokens,recomputed_tokens,cache_hit,energy_j,cpu_j,avg_w,j_per_output_token,j_per_turn,system_j_per_turn,resume_ttft_p50,resume_ttft_p90,first_ttft_p50,context_tokens_p50,context_tokens_max,temp_end_c,gpu_cost_per_1m_output_tokens,admit_slots,admit_turns,gate_wait_p50,gate_wait_p90,resume_latency_p50,resume_latency_p90
+vllm-gpu-8b,vllm,gpu-only,1,132.5,12,5.0,61,0,98.7,12200,723527,31872,691655,0.0441,48747.37,0.0,493.87,3.9957,799.14,799.14,3.2715,5.7521,5.3917,11790,13603,54.0,,,,0.0,0.0,3.2715,5.7521
+vllm-gate-8b,vllm,brain-v0-adaptive,1,121.66,12,5.0,54,0,91.68,10800,634948,396784,238164,0.6249,35527.1,0.0,387.51,3.2895,657.91,657.91,0.1411,1.3001,1.7605,11788,14174,50.0,,,4,0.0,0.0,0.1411,1.8283
+=== saved /root/5090-runs/gate/s12/gate-kit-raw.json and its .csv (copies in /)
+
+| policy | served | turns | cache hit | first p50 s | first p90 s | resume p50 s | resume p90 s | GPU J/turn |
+|---|---|---|---|---|---|---|---|---|
+| gpu-only | 12 | 61 | 0.0441 | 4.676 | 10.7266 | 3.2715 | 5.7521 | 799.14 |
+| brain-v0-adaptive | 12 | 54 | 0.6249 | 4.6794 | 38.2021 | 0.1411 | 1.8283 | 657.91 |
+
+Gate against baseline: turns -11.5%, GPU energy per turn -17.7%, first-turn p90 10.7266 -> 38.2021 s, sessions served 12 -> 12.
+
+Results: /root/5090-runs/gate/s12/gate-kit-results.json
+Please email that one file (see gate-kit/README.md).

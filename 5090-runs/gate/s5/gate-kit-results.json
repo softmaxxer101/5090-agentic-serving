@@ -1,0 +1,114 @@
+{
+ "kit": "gate-kit/1",
+ "model": "Qwen/Qwen3-8B",
+ "gpu": "name, driver_version, power.limit [W], memory.total [MiB]\nNVIDIA GeForce RTX 5090, 595.112.07, 575.00 W, 32607 MiB",
+ "host": {
+  "os": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "python": "3.12.13"
+ },
+ "settings": {
+  "sessions": [
+   5
+  ],
+  "pauses": [
+   5.0
+  ],
+  "duration": 90.0,
+  "context": 8000,
+  "max_len": 32768,
+  "tool_tokens": 400,
+  "answer_tokens": 200,
+  "rounds": 1
+ },
+ "meter": {
+  "joules": "0.8.2",
+  "devices": [
+   {
+    "name": "GPU 0 NVIDIA GeForce RTX 5090",
+    "kind": "gpu",
+    "method": "nvml counter"
+   }
+  ],
+  "notes": [],
+  "gpu_energy": "measured"
+ },
+ "errors": {},
+ "skipped": {},
+ "policies": [
+  {
+   "name": "vllm-gpu-8b",
+   "policy": "gpu-only",
+   "engine": "vllm",
+   "engine_version": "0.33.0",
+   "sessions": 5,
+   "sessions_served": 5,
+   "turns": 45,
+   "failed_requests": 0,
+   "errors": [],
+   "cache_hit": 0.8691,
+   "first_turn_latency_p50_s": 1.7449,
+   "first_turn_latency_p90_s": 3.1049,
+   "resume_latency_p50_s": 0.1454,
+   "resume_latency_p90_s": 0.1676,
+   "gpu_j_per_turn": 665.0,
+   "min_turns_per_session": 6,
+   "step_s": 90.0
+  },
+  {
+   "name": "vllm-gate-8b",
+   "policy": "brain-v0-adaptive",
+   "engine": "vllm",
+   "engine_version": "0.33.0",
+   "sessions": 5,
+   "sessions_served": 5,
+   "turns": 45,
+   "failed_requests": 0,
+   "errors": [],
+   "cache_hit": 0.8691,
+   "first_turn_latency_p50_s": 1.755,
+   "first_turn_latency_p90_s": 3.1127,
+   "resume_latency_p50_s": 0.1453,
+   "resume_latency_p90_s": 0.1666,
+   "gpu_j_per_turn": 664.26,
+   "min_turns_per_session": 6,
+   "step_s": 90.0,
+   "gate": {
+    "kv_capacity_tokens": 85616,
+    "theta": 1.2,
+    "peak_working_set_over_cache": 0.9,
+    "share_of_intervals_gate_on": 0.0,
+    "slots_min": 5
+   }
+  }
+ ],
+ "started_at": "2026-12-03T19:34:02Z",
+ "finished_at": "2026-12-03T19:44:22Z",
+ "gate_vs_baseline": {
+  "turns_change_pct": 0.0,
+  "gpu_j_per_turn_change_pct": -0.1,
+  "sessions_served": [
+   5,
+   5
+  ],
+  "first_turn_latency_p90_s": [
+   3.1049,
+   3.1127
+  ],
+  "resume_latency_p90_s": [
+   0.1676,
+   0.1666
+  ],
+  "cache_hit": [
+   0.8691,
+   0.8691
+  ]
+ },
+ "kit_run": {
+  "workload": "8b",
+  "gpu_preset": "h200",
+  "sessions": 5,
+  "engine_python": "/root/5090-v2-tools/agent-memory-wall/venv-vllm/bin/python",
+  "amd_stand_in": false,
+  "capacity_given": null
+ }
+}

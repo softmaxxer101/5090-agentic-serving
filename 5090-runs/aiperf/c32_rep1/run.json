@@ -1,0 +1,97 @@
+{
+  "schema": "joules/1",
+  "tool": "joules 0.8.3",
+  "kind": "run",
+  "command": [
+    "aiperf",
+    "profile",
+    "--model",
+    "Qwen/Qwen3-0.6B",
+    "--url",
+    "http://localhost:8000",
+    "--endpoint-type",
+    "chat",
+    "--streaming",
+    "--concurrency",
+    "32",
+    "--benchmark-duration",
+    "600",
+    "--benchmark-grace-period",
+    "60",
+    "--num-prefix-prompts",
+    "32",
+    "--prefix-prompt-length",
+    "2400",
+    "--synthetic-input-tokens-mean",
+    "645",
+    "--output-tokens-mean",
+    "128",
+    "--random-seed",
+    "42",
+    "--ui",
+    "none",
+    "--artifact-dir",
+    "/root/5090-runs/aiperf/c32_rep1/aiperf"
+  ],
+  "exit_code": 0,
+  "started_at": "2026-12-03T18:25:53+00:00",
+  "duration_s": 612.7342491929885,
+  "simulated": false,
+  "host": {
+    "os": "Linux",
+    "machine": "x86_64",
+    "cpu": "AMD EPYC 9554 64-Core Processor",
+    "python": "3.12.13"
+  },
+  "devices": [
+    {
+      "name": "GPU 0 NVIDIA GeForce RTX 5090",
+      "kind": "gpu",
+      "method": "nvml counter",
+      "energy_j": 231368.83200001717,
+      "avg_w": 377.6006193627094,
+      "peak_w": 421.11041164865065,
+      "idle_w": 131.1315081724681,
+      "above_idle_j": 151020.06579441568,
+      "gpu": {
+        "sm_clock_mhz": 2733.7762596071734,
+        "mem_clock_mhz": 13686.602049530316,
+        "sm_clock_max_mhz": 3090,
+        "clock_pct": 88.47172361188264,
+        "gpu_util_pct": 98.00768573868488,
+        "mem_util_pct": 55.71477369769428,
+        "temp_c_max": 57,
+        "power_limit_w": 575.0,
+        "throttled_pct": 0.08539709649871904,
+        "throttle_reasons": {
+          "power cap": 0.08539709649871904
+        },
+        "mem_used_pct_max": 20.715452203514584
+      },
+      "verdict": {
+        "bound": "compute",
+        "throttled": false,
+        "throttled_pct": 0.08539709649871904,
+        "reason": "power cap",
+        "summary": "compute-bound"
+      }
+    }
+  ],
+  "totals": {
+    "devices_j": 231368.83200001717,
+    "pue": 1.0,
+    "facility_j": 231368.83200001717,
+    "kwh": 0.06426912000000477,
+    "cost": {
+      "price_per_kwh": 0.1,
+      "amount": 0.006426912000000478
+    },
+    "co2": {
+      "g_per_kwh": 370,
+      "grams": 23.779574400001767
+    },
+    "above_idle_j": 151020.06579441568
+  },
+  "notes": [],
+  "samples": "/root/5090-runs/aiperf/c32_rep1/run.csv"
+}

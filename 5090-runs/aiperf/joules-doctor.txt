@@ -1,0 +1,29 @@
+joules doctor · joules 0.8.3
+
+This machine
+  · joules          0.8.3
+  · system          Linux 6.8.0-149-generic · x86_64
+  · CPU             AMD EPYC 9554 64-Core Processor
+  ✓ Python          3.12.13 (~/5090-v2-tools/a-bench/bin/python)
+  ! joules command  not on PATH: open a new terminal, or add ~/.local/bin to PATH
+
+What joules can measure
+  ✓ GPU 0 NVIDIA GeForce RTX 5090  124 W right now · nvml counter
+
+GPU drivers
+  ✓ NVIDIA driver                  595.112.07 · 1 GPU
+  ✓ GPU 0 NVIDIA GeForce RTX 5090  energy counter · process list available · 180 MHz · 22 °C · limit 575 W
+  ✓ clock locking (--lock-clocks)  permitted to try: running as <user> (GPU 0 max 3090 MHz). The driver still decides when you run it: containers and cloud notebooks (Kaggle, Colab) and MIG GPUs usually refuse even <user>, and joules says so before any run
+
+CPU energy counters
+  ! RAPL  present but needs <user>: run with sudo, or: sudo chmod a+r /sys/class/powercap/intel-rapl:*/energy_uj
+
+WattOps
+  · API key     none yet: --track and --share will ask for one (Settings → API keys)
+  ✓ connection  https://wattops.dev answered in 347 ms
+
+Local models
+  · Ollama  not installed (only needed for joules bench). To install it, run: curl -fsSL https://ollama.com/install.sh | sh.
+
+Works, with 2 warnings.
+Share this report as it is: it has no key, machine name, user name or home folder.

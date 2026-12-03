@@ -1,0 +1,6 @@
+KV capacity: 85616 tokens (metric: 5351 blocks x 16; log line: 85616)
+note: the kit's results say gpu_preset "h200" only because that is its default; --sessions sets the count
+2.0x of 85616 tokens at 10400 tokens a session: 16 sessions
+1.4x of 85616 tokens at 10400 tokens a session: 12 sessions
+1.0x of 85616 tokens at 10400 tokens a session: 8 sessions
+0.6x of 85616 tokens at 10400 tokens a session: 5 sessions
